@@ -109,14 +109,20 @@ Install YOLO manually:
 
 pip install ultralytics
 
-# make sure you have the following versions
+### Make sure you have the following versions
 
 streamlit
+
 tensorflow==2.15.0
+
 keras==3.0.5
+
 opencv-python-headless==4.8.1.78
+
 numpy
+
 Pillow
+
 ultralytics
 
 Slow performance:
