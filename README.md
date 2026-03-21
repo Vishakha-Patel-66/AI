@@ -1,9 +1,40 @@
-AI Fruit Quality Detection System
+# 🥗 AI Fruit Quality & Nutrition Analyzer
 
-This project uses YOLOv8 to detect fruits in an image and a TensorFlow/Keras model to classify the quality of each detected fruit as GOOD, NORMAL, or BAD.
-The app runs using Streamlit, and users can test it using their laptop or PC camera.
+## 📌 Overview
+This project is an AI-powered web application that detects fruits using YOLOv8, analyzes their freshness, and provides detailed nutritional insights along with health recommendations.
 
-Requirements
+It helps users make better food choices and reduce food waste.
+
+---
+
+## 🚀 Features
+- 🍎 Real-time Fruit Detection using YOLOv8
+- 📊 Freshness Score with visualization (Gauge Chart)
+- 🥗 Nutrition Analysis (per 100g)
+- 🩺 Disease-based Diet Recommendations
+- 📈 Interactive Charts using Plotly
+- 📄 PDF Report Generation
+
+---
+
+## 🛠️ Technologies Used
+- Python
+- Streamlit
+- OpenCV
+- YOLOv8 (Ultralytics)
+- Pandas
+- NumPy
+- Plotly
+- ReportLab
+
+---
+
+
+---
+
+
+
+## Requirements
 
 Make sure the following files are in the same folder:
 
@@ -19,7 +50,7 @@ requirements.txt
 
 You must have Python 3.9 or above installed.
 
-How to Run the App
+## ▶️ How to Run the Project
 
 Open Terminal / CMD inside the project folder.
 
@@ -40,7 +71,7 @@ Mac/Linux:
 source venv/bin/activate
 
 
-Install required packages:
+### 1️⃣ Install dependencies
 
 pip install -r requirements.txt
 
@@ -51,16 +82,21 @@ streamlit run app.py
 
 
 A browser window will open automatically.
-
 Allow camera permissions, click Take Picture, and the app will:
-
 Detect fruits
-
-Predict their quality
-
+Predict their quality and give the freshness score with its nutrition , diet & diseases Recommendations.
 Display confidence and shelf-life information
 
-Common Issues
+
+## 🎯 Project Objective
+The main objective of this project is to:
+- Detect fruits using AI
+- Analyze freshness automatically
+- Provide nutritional and health insights
+- Help users make healthy diet decisions
+
+
+## Common Issues
 
 Model not found
 Ensure the .keras, .pt, and .txt files are in the same folder as app.py.
